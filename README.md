@@ -141,9 +141,9 @@ Want this scraper customized for your site? I can build and adjust scrapers for 
 
 ---
 
-## 💖 Support This Project
+## 🌟 Support This Project
 
-If this saved you time or helped your research, please ⭐ star the repo — it helps others find it and keeps the builds coming.
+If this saved you time or helped you, please ✨ star the repository — it helps others find it and keeps the builds coming. Thank you for taking the time to read through the entire repository💝.
 
 ## 📄License
 
